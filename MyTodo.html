@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-dos App</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color:azure;
+        }
+
+        #footer {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="#">To-dos App</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item active">
+                    <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">About Us</a>
+                </li>
+                <li class="nav-item">
+
+                    <a class="nav-link active" href="#" id="date">Date</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="#" id="time">time</a>
+                </li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <!-- This is the Area Where the Todo Will be added -->
+    <div class="container mt-5">
+        <div class="empty-div bg-dark p-5" style="border-radius: 15px;">
+            <form id="todoForm">
+                <div class="form-group">
+                    <label for="todoTitle" class="text-light">Todo</label>
+                    <input type="text" class="form-control" id="todoTitle" aria-describedby="emailHelp">
+                </div>
+                <div class="form-group text-light">
+                    <label for="todoDesciption">Todo Description</label>
+                    <textarea class="form-control" id="todoDesciption" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" id="addTodo">Add Todo</button>
+                <button type="button" class="btn btn-danger mx-3" id="deleteAllTodo">Delete All Todos</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- This will be the area where the todos will be displayed -->
+
+    <div class="container mt-5 mb-5" id="todoDisplay">
+
+    </div>
+
+    <br>
+    <br>
+    <!-- This is footer -->
+    
+    <nav aria-label="breadcrumb" class="bg-dark mt-5" id="footer">
+        <ol class="breadcrumb bg-dark">
+            <li class="breadcrumb-item text-light" aria-current="page"><span>Contact Us:</span>
+                <span>
+                    <p>luftwafe3321@yahoo.com</p>
+                </span>
+            </li>
+        </ol>
+    </nav>
+
+
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="MyTodo.js"></script>
+
+</body>
+
+</html>
